@@ -1,6 +1,6 @@
 import React from "react";
 import { SearchContainer, SuggestedSongsContainer } from "./Styles";
-import axiosWithAuth from "../utils/axiosWithAuth";
+import { axiosWithAuth } from "../utils/axiosWithAuth";
 import SongCard from "./SongCard";
 import Button3 from "./Styles2/Button3";
 
